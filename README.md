@@ -1,55 +1,25 @@
-# Mintlify Starter Kit
+# Jinko Travel API and MCP for AI agents
 
-Use the starter kit to get your docs deployed and ready to customize.
+Build an assistant that can book flights and hotels. With Jinko, the traveler can choose a fare, add a room to the same trip and review one total before paying.
 
-Click the green **Use this template** button at the top of this repo to copy the Mintlify starter kit. The starter kit contains examples with
+[Official documentation](https://docs.gojinko.com/introduction) · [Get a sandbox key](https://dashboard.gojinko.com/developers/keys) · [TypeScript SDK](https://docs.gojinko.com/connect/sdk)
 
-- Guide pages
-- Navigation
-- Customizations
-- API reference pages
-- Use of popular components
+## Connect your application
 
-**[Follow the full quickstart guide](https://starter.mintlify.com/quickstart)**
+Start with [Travel API and MCP](guides/travel-api-and-mcp.md) to connect a backend or an assistant. To try a first search from a terminal, use the [Jinko CLI](guides/cli.md).
 
-## AI-assisted writing
+## Build a booking
 
-Set up your AI coding tool to work with Mintlify:
+| Guide | What you will learn |
+| --- | --- |
+| [Flight Booking API and MCP](guides/flights.md) | Search live fares, compare baggage rules and check ticketing. |
+| [Hotel Booking API and MCP](guides/hotels.md) | Compare room rates, verify cancellation terms and book the right occupancy. |
+| [Trips and checkout](guides/trips-and-checkout.md) | Add one or more items, send a hosted payment link and verify each reservation. |
 
-```bash
-npx skills add https://mintlify.com/docs
-```
+## Can an agent book a flight and hotel in one checkout?
 
-This command installs Mintlify's documentation skill for your configured AI tools like Claude Code, Cursor, Windsurf, and others. The skill includes component reference, writing standards, and workflow guidance.
+Yes. Add the selected fare and room rate to the same Jinko trip. The traveler pays once, and each reservation has its own confirmation. Follow the [combined booking example](guides/trips-and-checkout.md#book-a-flight-and-hotel-in-one-checkout).
 
-See the [AI tools guides](/ai-tools) for tool-specific setup.
+## More resources
 
-## Development
-
-Install the [Mintlify CLI](https://www.npmjs.com/package/mint) to preview your documentation changes locally. To install, use the following command:
-
-```
-npm i -g mint
-```
-
-Run the following command at the root of your documentation, where your `docs.json` is located:
-
-```
-mint dev
-```
-
-View your local preview at `http://localhost:3000`.
-
-## Publishing changes
-
-Install our GitHub app from your [dashboard](https://dashboard.mintlify.com/settings/organization/github-app) to propagate changes from your repo to your deployment. Changes are deployed to production automatically after pushing to the default branch.
-
-## Need help?
-
-### Troubleshooting
-
-- If your dev environment isn't running: Run `mint update` to ensure you have the most recent version of the CLI.
-- If a page loads as a 404: Make sure you are running in a folder with a valid `docs.json`.
-
-### Resources
-- [Mintlify documentation](https://mintlify.com/docs)
+[Car rentals](https://docs.gojinko.com/guides/car-rental-booking) · [Agent payments](https://docs.gojinko.com/guides/shared-payment-token) · [Booking webhooks](https://docs.gojinko.com/guides/webhooks)
